@@ -8,7 +8,7 @@
   "maintenancePolicy": "self-maintained-lightweight-no-upstream-sync",
   "maintenanceRules": 68,
   "maintenanceSource": "ccccxp/LeagueSkins",
-  "maintenanceSourceCommit": "b22aea27d70e8268ac2c02b084af7363c4117fae",
+  "maintenanceSourceCommit": "50d33f17fd5365000cb9b249554ca3520d117912",
   "ordinaryPackages": 9777,
   "patch": "16.21",
   "previewImages": 47,
