@@ -4,7 +4,7 @@
   "fallbackReplacedOutdated": 34,
   "fallbackSourceWins": 34,
   "maintenanceIncrementalPackages": 8075,
-  "maintenancePinnedPackages": 34,
+  "maintenancePinnedPackages": 35,
   "maintenancePolicy": "self-maintained-lightweight-no-upstream-sync",
   "maintenanceRules": 68,
   "maintenanceSource": "ccccxp/LeagueSkins",
